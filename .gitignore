@@ -169,3 +169,10 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+# Added by repository standards
+.env.local
+*.pyc
+.DS_Store
+node_modules/
+.venv/
