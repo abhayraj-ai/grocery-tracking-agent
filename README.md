@@ -1,5 +1,7 @@
 # Grocery Tracking Agent 🛒
 
+[![CI](https://github.com/abhayraj-ai/grocery-tracking-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/abhayraj-ai/grocery-tracking-agent/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 An intelligent AI-powered grocery management system built with CrewAI and Google's Gemini model. The system helps you track groceries, manage expiration dates, get recipe recommendations, and monitor grocery expenses through a team of specialized AI agents. Now with support for processing receipt images directly!
 
 ## Overview 🎯
@@ -164,4 +166,8 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 
 ## License 📄
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details. 
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Security
+
+Please report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
